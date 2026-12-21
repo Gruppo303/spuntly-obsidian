@@ -1,0 +1,7 @@
+node_modules/
+main.js
+*.map
+data.json
+.DS_Store
+/e2e/vault/
+/e2e/out/

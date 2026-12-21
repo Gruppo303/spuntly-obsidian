@@ -1,0 +1,12 @@
+/* Spuntly: settings status line and status bar item. */
+.spuntly-status .setting-item-description {
+	color: var(--text-muted);
+}
+
+.spuntly-status.spuntly-status-ok .setting-item-description {
+	color: var(--text-success);
+}
+
+.spuntly-statusbar.spuntly-offline {
+	color: var(--text-faint);
+}

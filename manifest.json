@@ -1,0 +1,10 @@
+{
+	"id": "spuntly",
+	"name": "Spuntly",
+	"version": "1.0.0",
+	"minAppVersion": "1.8.7",
+	"description": "Turn dated tasks into Spuntly reminders that ring even when your vault is closed, and bring tagged Spuntly notes into your daily note.",
+	"author": "Spuntly",
+	"authorUrl": "https://spuntly.com",
+	"isDesktopOnly": true
+}
